@@ -1,0 +1,41 @@
+name: pomowork_mobile
+description: "Pomowork - yerel SQLite Pomodoro ve satranç takip uygulaması"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.8.1
+  flutter_local_notifications: ^23.0.4
+  flutter_timezone: ^5.1.1
+  path: ^1.9.1
+  provider: ^6.1.5+1
+  share_plus: ^13.3.1
+  sqflite: ^2.4.6
+  timezone: ^0.11.2
+  material_ui: ^1.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  sqflite_common_ffi: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/chime.wav
+    - assets/icon/app_icon.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/icon/app_icon.png
+  adaptive_icon_background: "#10151D"
+  adaptive_icon_foreground: assets/icon/app_icon_foreground.png
+  min_sdk_android: 23
